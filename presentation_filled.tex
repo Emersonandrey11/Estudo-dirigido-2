@@ -1,0 +1,510 @@
+\documentclass[pdf]{beamer}
+\mode<presentation>{\usetheme{Warsaw}}
+
+\setbeamertemplate{headline}{%
+  \leavevmode%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.5ex,dp=1.25ex,left]{section in head/foot}%
+    \hspace*{1em}\insertsection
+  \end{beamercolorbox}%
+}
+
+% ======================= BIBLIOGRAFIA ==========================
+% Usando APENAS biblatex + biber
+\usepackage[backend=biber,style=ieee]{biblatex}
+\addbibresource{ref.bib} % 
+
+% ======================= PACOTES ===============================
+%\usepackage{amsmath}
+\usepackage[export]{adjustbox}
+\usepackage{subcaption}
+\usepackage{wrapfig}
+\usepackage{pdfpages}
+\usepackage{ragged2e}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Metadata %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\hypersetup
+{
+	%Separate multiple authors by comma
+	pdfauthor={Emerson Conceição},
+	pdftitle={Estudo de semicondutores monolíticos bidirecionais em corrente aplicado ao conversor fonte de corrente},
+	pdfsubject={Instructions, Tutorials, Guidelines},
+	pdfkeywords={SPSAS19, guidelines, presentation format},
+	colorlinks=false
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Title related %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\setbeamertemplate{subsection in toc}[default]
+
+%The contact for one of the authors MUST be embedded on the title (see below)
+\title[Contato: Emerson Conceição]{Estudo de semicondutores monolíticos bidirecionais em corrente aplicado ao conversor fonte de corrente}
+%Subtitle (if needed)
+\subtitle{Programa de Mestrado em Engenharia Elétrica}
+%For LICENSE, we suggest CC-BY-SA, but you are free to choose your own as long
+%as the LICENSE you choose is AT LEAST as permissive as CC-BY-SA
+\date[2019]{Institute of Mathematics and Statistics - USP - 2019\\ \vspace{0.5cm} {\includegraphics[height=0.5cm, keepaspectratio]{gan.pdf}}}
+\author[Emerson \hspace{0.2cm} {\includegraphics[height=0.2cm, keepaspectratio]{gan.pdf}}]{\texorpdfstring{Emerson Conceição}{}}
+\institute[UDESC]{UDESC}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%% Presentation begins here %%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Sumário}
+  \tableofcontents
+\end{frame}
+
+\section{Introdução e Motivação}
+
+\begin{frame}{Contexto e tendências em eletrônica de potência}
+  \begin{itemize}
+    \item Transição para uma sociedade majoritariamente elétrica: geração renovável, mobilidade elétrica, indústria 4.0.
+    \item Exigência de maior eficiência energética e redução de volume/peso dos conversores.
+    \item Evolução dos semicondutores de potência: de Si para dispositivos WBG (SiC, GaN) e UWBG (diamante).
+    \item Oportunidade de rever topologias ``clássicas'', como inversores fonte de corrente (CSI), à luz dos novos dispositivos.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Limitações dos dispositivos Si em conversores modernos}
+  \begin{itemize}
+    \item MOSFETs e IGBTs de Si próximos ao limite teórico de material (bloqueio, perdas, temperatura).
+    \item Topologias baseadas em fonte de tensão dependem de grandes capacitores de barramento (volume, confiabilidade).
+    \item Em CSIs, necessidade de diodo em série com a chave aumenta fortemente as perdas de condução.
+    \item Frequência de chaveamento limitada, o que impede a redução de filtros e integradores em sistemas IMD.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Motivação específica deste trabalho}
+  \begin{itemize}
+    \item Explorar semicondutores WBG com capacidade intrínseca de operação bidirecional em corrente.
+    \item Investigar chaves monolíticas bidirecionais (M-BDS) aplicadas a conversores fonte de corrente.
+    \item Avaliar ganhos em eficiência, densidade de potência e simplicidade de topologia.
+    \item Contribuir para a futura integração de eletrônica de potência ao motor (IMD) baseada em CSIs com M-BDS.
+    \item Estudar os \textbf{materiais}, \textbf{estrutura física} e \textbf{características} dos M-BDS.
+  \end{itemize}
+\end{frame}
+
+\section{Fundamentos de dispositivos WBG e GaN}
+
+\subsection{Materiais WBG e UWBG}
+
+\begin{frame}{Panorama de materiais semicondutores de potência}
+  \begin{itemize}
+    \item Comparação básica:
+      \begin{itemize}
+        \item Si: bandgap $\approx 1{,}1$ eV; tecnologia madura, porém limitada em campo crítico e temperatura.
+        \item SiC: bandgap $\approx 3{,}3$ eV; alta tensão, alta temperatura, muito usado em tração e renováveis.
+        \item GaN: bandgap $\approx 3{,}4$ eV; alta mobilidade eletrônica, excelente para alta frequência.
+        \item Diamante (UWBG): bandgap $\approx 5{,}5$ eV; grande potencial futuro, ainda em estágio de pesquisa.
+      \end{itemize}
+    \item Dispositivos WBG permitem:
+      \begin{itemize}
+        \item Redução de perdas de condução e comutação.
+        \item Operação em maiores frequências de chaveamento.
+        \item Aumento de densidade de potência e redução de volume.
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\subsection{HEMT GaN lateral e R\_DS(on) dinâmico}
+
+\begin{frame}{HEMT GaN lateral e formação do 2DEG}
+  \begin{itemize}
+    \item Estrutura típica: AlGaN/GaN sobre substrato (Si, SiC, etc.) formando um gás bidimensional de elétrons (2DEG).
+    \item Em dispositivos enhancement-mode, a aplicação de $V_{GS}$ positivo ``liga'' o canal 2DEG.
+    \item Propriedades chave:
+      \begin{itemize}
+        \item Alta densidade de carga no 2DEG $\Rightarrow$ baixa $R_{DS(on)}$ estática.
+        \item Elevado $dv/dt$ e $di/dt$ possíveis, com baixas perdas de comutação.
+      \end{itemize}
+    \item Desafio: comportamento dinâmico da resistência de condução.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{R\_DS(on) estático versus dinâmico em GaN}
+  \begin{itemize}
+    \item $R_{DS(on),\text{estático}}$: medido em condições DC, sem estresse de comutação.
+    \item $R_{DS(on),\text{dinâmico}}$: resistência efetiva durante operação em chaveamento.
+    \item Fenômenos envolvidos:
+      \begin{itemize}
+        \item Aprisionamento de elétrons em defeitos do buffer e interfaces (traps).
+        \item Mechanismos de:
+          \begin{itemize}
+            \item \textit{Off-state trapping}: altos campos verticais em $V_{DS}$ elevado.
+            \item \textit{Hot-electron trapping}: elétrons de alta energia durante a sobreposição $V \times I$.
+          \end{itemize}
+      \end{itemize}
+    \item Impactos:
+      \begin{itemize}
+        \item Aumento de perdas de condução e temperatura de junção.
+        \item Possível redução de confiabilidade se não tratado no projeto de sistema.
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Mitigação do R\_DS(on) dinâmico no nível de sistema}
+  \begin{itemize}
+    \item Topologias \textbf{soft-switching} reduzem a incidência de hot-electron trapping.
+    \item Controle do perfil de tensão/corrente:
+      \begin{itemize}
+        \item Limitação de overshoots e ringing em $V_{DS}$.
+        \item Gate driving otimizado (tensões, tempos de subida/descida, resistores de gate).
+      \end{itemize}
+    \item Layout e empacotamento:
+      \begin{itemize}
+        \item Baixa indutância de loop para reduzir surtos.
+        \item Utilização de packages otimizados para GaN (e.g. e-mode, cascode, módulos).
+      \end{itemize}
+    \item Relevância para o trabalho:
+      \begin{itemize}
+        \item Essencial para aproveitar o potencial das chaves monolíticas GaN em CSIs.
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\section{Chaves monolíticas bidirecionais (M-BDS)}
+
+\begin{frame}{Conceito de chave monolítica bidirecional}
+  \begin{itemize}
+    \item Objetivo: dispositivo único capaz de:
+      \begin{itemize}
+        \item Bloquear tensão em ambas polaridades.
+        \item Conduzir corrente em ambas direções.
+      \end{itemize}
+    \item Em MOSFETs convencionais:
+      \begin{itemize}
+        \item Bidirecional em corrente, mas bloqueio de apenas uma polaridade.
+        \item Implementação de BDS exige normalmente 4 MOSFETs (2 inverso-série em paralelo).
+      \end{itemize}
+    \item M-BDS:
+      \begin{itemize}
+        \item Uma única região de deriva (\textit{single-drift-region}) compartilhada.
+        \item Duplo gate (um para cada sentido de bloqueio).
+        \item Redução do $R_{on}$ total e da área de chip em relação à solução discreta.
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Vantagens das M-BDS em relação a soluções discretas}
+  \begin{itemize}
+    \item Redução de área ativa de aproximadamente $4\times \rightarrow 1\times$ para mesma função BDS.
+    \item Menores perdas de condução e possibilidade de corrente RMS maior.
+    \item Redução de indutâncias parasitas internas (chip-level).
+    \item Simplificação de gate driving em comparação com arranjos complexos back-to-back.
+    \item Potencial para integração em módulos inteligentes com drivers dedicados.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Estado da arte e tendências em M-BDS}
+  \begin{itemize}
+    \item Dispositivos ainda em transição de protótipo/laboratório para produtos comerciais.
+    \item Plataformas baseadas em GaN mostram-se promissoras para tensões até a faixa de 600--1200 V.
+    \item Interesses principais:
+      \begin{itemize}
+        \item Conversores AC-AC diretos (e.g. matrix converters).
+        \item Retificadores de 3 níveis (Vienna, T-Type).
+        \item Conversores fonte de corrente de alto desempenho.
+      \end{itemize}
+    \item Espera-se, no médio prazo:
+      \begin{itemize}
+        \item Catálogo comercial de M-BDS padronizados.
+        \item Modelos de simulação mais maduros (SPICE, LTspice, PLECS).
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\section{Aplicação ao conversor fonte de corrente (CSI)}
+
+\begin{frame}{Revisão: inversor fonte de corrente convencional}
+  \begin{itemize}
+    \item DC link implementado por indutor de corrente quase constante.
+    \item Chaves necessitam de capacidade de bloqueio reverso de tensão.
+    \item Implementação típica:
+      \begin{itemize}
+        \item IGBT/MOSFET em série com diodo de bloqueio reverso.
+        \item Perdas de condução elevadas devido à queda no diodo.
+      \end{itemize}
+    \item Vantagens do CSI:
+      \begin{itemize}
+        \item Menor estresse de sobretensão no motor.
+        \item Menor EMI em comparação com VSI de alta $dv/dt$.
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{CSI com chaves WBG de quatro quadrantes}
+  \begin{itemize}
+    \item Uso de chaves de quatro quadrantes (FQ) baseadas em WBG elimina o diodo em série.
+    \item Resultados reportados:
+      \begin{itemize}
+        \item Redução significativa das perdas de condução do inversor.
+        \item Maior eficiência em ampla faixa de carga.
+      \end{itemize}
+    \item Desafio:
+      \begin{itemize}
+        \item Característica FQ pode gerar sobrecorrentes transitórias durante comutações mal coordenadas.
+      \end{itemize}
+    \item Necessidade de métodos de comutação específicos para FQ switches em CSIs.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Comutação segura de FQ switches em CSI}
+  \begin{itemize}
+    \item Estratégia geral:
+      \begin{itemize}
+        \item Sincronizar desligamento e religamento das chaves de forma a evitar caminhos de corrente indesejados.
+        \item Garantir que o caminho do indutor de corrente nunca seja interrompido.
+      \end{itemize}
+    \item Técnicas:
+      \begin{itemize}
+        \item Janelas de dead-time cuidadosamente ajustadas.
+        \item Sequenciamento de gate signals entre os dois sentidos da M-BDS.
+        \item Eventual uso de \textit{snubbers} ou clamp ativo para limitar sobretensões.
+      \end{itemize}
+    \item Impacto:
+      \begin{itemize}
+        \item Comutação com menores picos de corrente.
+        \item Maior confiabilidade e menor estresse sobre o dispositivo.
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Benefícios esperados em um CSI com M-BDS}
+  \begin{itemize}
+    \item Eliminação do diodo em série $\Rightarrow$ redução direta das perdas de condução.
+    \item Possibilidade de operar em maiores frequências de chaveamento:
+      \begin{itemize}
+        \item Redução de filtros de saída e do volume do indutor de barramento.
+      \end{itemize}
+    \item Melhor desempenho dinâmico de corrente na máquina.
+    \item Potencial de integração em sistemas IMD, com menor volume total.
+  \end{itemize}
+\end{frame}
+
+\section{Desafios, oportunidades e perspectivas}
+
+\begin{frame}{Desafios tecnológicos e de projeto}
+  \begin{itemize}
+    \item Dispositivo:
+      \begin{itemize}
+        \item Controle de $R_{DS(on)}$ dinâmico e fenômenos de aprisionamento.
+        \item Robustez a surtos, SOA em quatro quadrantes.
+      \end{itemize}
+    \item Gate driving:
+      \begin{itemize}
+        \item Estratégias para dois gates por dispositivo (M-BDS dual-gate).
+        \item Imunidade a ruído em alta $dv/dt$ e $di/dt$.
+      \end{itemize}
+    \item Sistema:
+      \begin{itemize}
+        \item Métodos de proteção (sobre-corrente, sobre-tensão) adaptados a M-BDS.
+        \item Modelagem e caracterização precisa para projeto confiável.
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Oportunidades de pesquisa em conversores com M-BDS}
+  \begin{itemize}
+    \item Desenvolvimento de estratégias de modulação e comutação específicas para CSIs com M-BDS.
+    \item Otimização conjunto de:
+      \begin{itemize}
+        \item Dispositivo, gate driver e layout de potência.
+      \end{itemize}
+    \item Aplicação em:
+      \begin{itemize}
+        \item Retificadores de três níveis (Vienna, T-type).
+        \item Conversores AC-AC diretos (matrix converters compactos).
+        \item Drives integrados de máquinas elétricas.
+      \end{itemize}
+    \item Análise de densidade de potência, eficiência e custo em relação a soluções baseadas em Si/SiC convencionais.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Perspectivas futuras}
+  \begin{itemize}
+    \item Médio prazo:
+      \begin{itemize}
+        \item Consolidação de um portfólio comercial de M-BDS em GaN e possivelmente SiC.
+        \item Disponibilização de módulos inteligentes com drivers integrados.
+      \end{itemize}
+    \item Longo prazo:
+      \begin{itemize}
+        \item Dispositivos UWBG (diamante) para aplicações de altíssima tensão e frequência.
+        \item Convergência entre conversores AC-DC, DC-DC e AC-AC usando blocos básicos baseados em M-BDS.
+      \end{itemize}
+    \item Para o programa de mestrado:
+      \begin{itemize}
+        \item O tema se alinha com as principais tendências internacionais em eletrônica de potência.
+        \item Alto potencial de publicações e continuidade em nível de doutorado.
+      \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\section{Teste}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%   PROPRIEDADE DOS MATERIAIS %%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}{Propriedade dos semicondutores}
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \footnotesize
+     \begin{justify}
+       \begin{itemize}
+        \item As propriedades \textbf{\textit{Energy gap}} e \textbf{\text{Electric Field}} definem a tensão de operação.
+        \item As propriedades \textbf{\textit{Electron velocity}} e \textbf{\text{Electron mobility}} definem a frequência de operação.
+        \item As propriedades \textbf{\textit{Thermal conductivity}} e \textbf{\text{Melting point}} definem a temperatura de operação.
+      \end{itemize}    
+     \end{justify}
+    \end{column}
+
+    \begin{column}{0.5\textwidth}
+      \begin{figure}
+        \centering
+        \includegraphics[width=0.9\linewidth]{figs/materiais.pdf}
+        \label{fig:comparison}
+        \captionsetup{font=tiny}
+        \caption{Propriedades dos semicondutores \cite{gan}}
+      \end{figure}
+    \end{column}
+
+  \end{columns}
+\end{frame}
+
+\begin{frame}{\textit{Energy gap} e \textit{Electric Field}}
+  \footnotesize
+  \begin{justify}
+    Dispositivos com \textbf{\textit{Energy gap}} e \textbf{\text{Electric Field}} elevados possuem regiões de deriva menores, contribuindo para diminuir a área de \textit{chip} e também da resistência de condução $R_{ds,on}$      
+  \end{justify}
+  \begin{columns}[T]
+      \begin{column}{0.5\textwidth}
+        \centering
+        \footnotesize
+          \begin{justify}
+           Fônons + Impurezas resultam em espalhamento que resultam em menor mobilidade.    
+          \end{justify}
+
+      \end{column}
+
+    \begin{column}{0.5\textwidth}
+      \footnotesize
+      \textbf{\textit{Mobilidade elétrica}} 
+      \begin{equation}
+          \mu = \frac{v_d}{E}.
+      \end{equation}
+      Onde:
+      \begin{itemize}
+        \item $v_d$ é chamada de \textit{drift velocity} ($\frac{cm}{s}$).
+        \item $E$ é o campo elétrico.
+      \end{itemize}
+
+
+    \end{column}
+
+  \end{columns}
+\end{frame}
+
+\section{Estrutura física do GaN}
+
+\begin{frame}{Estrutura física do GaN}
+
+\begin{columns}[T]
+
+    %==== Coluna da esquerda ====
+    \begin{column}{0.48\textwidth}
+        \begin{itemize}
+            \item Descrever estrutura típica do GaN
+        \end{itemize}
+    \end{column}
+
+    %==== Coluna da direita ====
+    \begin{column}{0.48\textwidth}
+        \begin{figure}
+        \captionsetup{font=scriptsize}
+            \centering
+            \includegraphics[width=0.8\linewidth]{gan.pdf}
+            \caption{Estrutura típica de um HEMT GaN lateral \cite{gan}}
+            \label{fig:placeholder2}
+        \end{figure}
+    \end{column}
+
+\end{columns}
+
+\end{frame}
+
+
+\section{Conclusões}
+
+\begin{frame}{Conclusões principais}
+  \begin{itemize}
+    \item Dispositivos WBG, em especial GaN, viabilizam novas arquiteturas de conversores de alta eficiência.
+    \item Chaves monolíticas bidirecionais (M-BDS) removem o ``overhead'' de área e perdas das implementações discretas de BDS.
+    \item CSIs com M-BDS apresentam forte potencial para aplicações em drives de máquinas e conversores de interface de rede.
+    \item Ainda há desafios relevantes em modelagem, comutação segura e padronização de dispositivos.
+  \end{itemize}
+\end{frame}
+
+
+% RESULTADOS EXPERIMENTAIS ENTRE FET+DIODO VERSUS B2B MOSFETS
+
+\begin{frame}{Elevação de Temperatura - FET+Diodo x B2B FETs}
+
+\begin{columns}[T] % [T] = alinhar topo
+
+    %==== Coluna da esquerda: tópicos ====
+    \begin{column}{0.5\textwidth}
+
+    Performance térmica: 
+        \begin{itemize}
+            \item Gerenciamento térmico desafiador
+            \item Comprovação experimental das suposições 
+            \item $f_s$ = 125\;{kHz}
+        \end{itemize}
+    \end{column}
+
+    %==== Coluna da direita: figura ====
+    \begin{column}{0.6\textwidth}
+        \begin{figure}
+            \centering
+            \captionsetup{font=scriptsize}
+            \includegraphics[width=1\linewidth]{CSIxBench.jpg}
+            \caption{Temperatura @ $P_o$=3\;{kW}, $f_s$=125\;{kHz}}
+            \label{fig:placeholder}
+        \end{figure}
+    \end{column}
+
+\end{columns}
+
+\end{frame}
+
+
+\begin{frame}{Trabalhos futuros no mestrado}
+  \begin{itemize}
+    \item Levantamento e revisão sistemática da literatura em M-BDS e CSIs WBG.
+    \item Modelagem e simulação de um CSI com chaves monolíticas GaN.
+    \item Projeto de estratégia de comutação e modulação apropriada.
+    \item Prototipagem e caracterização experimental (se viável no cronograma do programa).
+  \end{itemize}
+\end{frame}
+
+% ===================== REFERÊNCIAS ============================
+% Vai listar todas as entradas do ref.bib, mesmo sem cite
+\nocite{*}
+
+\begin{frame}[allowframebreaks]{Referências}
+    \printbibliography
+\end{frame}
+
+\begin{frame}
+  \centering
+  \Large Obrigado!\\[0.5cm]
+  \normalsize Perguntas?
+\end{frame}
+
+\end{document}

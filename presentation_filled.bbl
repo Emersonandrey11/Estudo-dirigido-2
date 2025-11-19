@@ -1,0 +1,70 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{gan}{article}{}
+      \name{author}{4}{}{%
+        {{hash=dd42f5037032b8cc48f4e2dac96162f9}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Guangyu},
+           giveni={G\bibinitperiod}}}%
+        {{hash=7433a0675c608a54e7b04c4c78cad7b5}{%
+           family={Wen},
+           familyi={W\bibinitperiod},
+           given={Huiqing},
+           giveni={H\bibinitperiod}}}%
+        {{hash=4d7b40882a0f3cad65155854ac2add23}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Wen},
+           giveni={W\bibinitperiod}}}%
+        {{hash=99b3b2e56c8f5ffeb95b882b3da68136}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Fan},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{12b5289c9cf59c0accbc827b2003d174}
+      \strng{fullhash}{9da62e853edc56801245552cbe5183ce}
+      \strng{bibnamehash}{9da62e853edc56801245552cbe5183ce}
+      \strng{authorbibnamehash}{9da62e853edc56801245552cbe5183ce}
+      \strng{authornamehash}{12b5289c9cf59c0accbc827b2003d174}
+      \strng{authorfullhash}{9da62e853edc56801245552cbe5183ce}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Power Electronics}
+      \field{number}{7}
+      \field{title}{Physical Structure, Characteristics, and Applications of Monolithic Bidirectional Switches: A Comprehensive Review}
+      \field{volume}{40}
+      \field{year}{2025}
+      \field{pages}{9187\bibrangedash 9199}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1109/TPEL.2025.3543635
+      \endverb
+      \keyw{Silicon carbide;Silicon;Substrates;Resistance;Voltage;Semiconductor diodes;Topology;Switches;Reviews;Performance evaluation;GaN;matrix converter;monolithic bidirectional switch;review;SiC}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
