@@ -8,10 +8,15 @@
   \end{beamercolorbox}%
 }
 
+\setbeamertemplate{footline}{
+  \hfill \insertframenumber{} / \inserttotalframenumber \hspace{3mm}
+}
+
 % ======================= BIBLIOGRAFIA ==========================
 % Usando APENAS biblatex + biber
 \usepackage[backend=biber,style=ieee]{biblatex}
 \addbibresource{ref.bib} % 
+
 
 % ======================= PACOTES ===============================
 %\usepackage{amsmath}
@@ -20,6 +25,7 @@
 \usepackage{wrapfig}
 \usepackage{pdfpages}
 \usepackage{ragged2e}
+\usepackage{xcolor}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Metadata %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -39,11 +45,11 @@
 %The contact for one of the authors MUST be embedded on the title (see below)
 \title[Contato: Emerson Conceição]{Estudo de semicondutores monolíticos bidirecionais em corrente aplicado ao conversor fonte de corrente}
 %Subtitle (if needed)
-\subtitle{Programa de Mestrado em Engenharia Elétrica}
+\subtitle{}
 %For LICENSE, we suggest CC-BY-SA, but you are free to choose your own as long
 %as the LICENSE you choose is AT LEAST as permissive as CC-BY-SA
-\date[2019]{Institute of Mathematics and Statistics - USP - 2019\\ \vspace{0.5cm} {\includegraphics[height=0.5cm, keepaspectratio]{gan.pdf}}}
-\author[Emerson \hspace{0.2cm} {\includegraphics[height=0.2cm, keepaspectratio]{gan.pdf}}]{\texorpdfstring{Emerson Conceição}{}}
+\date[2025]{\ \vspace{0.5cm} {}}
+\author[Emerson \hspace{0.2cm} {}]{\texorpdfstring{Emerson Conceição}{}}
 \institute[UDESC]{UDESC}
 
 
@@ -85,8 +91,19 @@
     \item Investigar chaves monolíticas bidirecionais (M-BDS) aplicadas a conversores fonte de corrente.
     \item Avaliar ganhos em eficiência, densidade de potência e simplicidade de topologia.
     \item Contribuir para a futura integração de eletrônica de potência ao motor (IMD) baseada em CSIs com M-BDS.
-    \item Estudar os \textbf{materiais}, \textbf{estrutura física} e \textbf{características} dos M-BDS.
   \end{itemize}
+\end{frame}
+
+\section{Objeto de estudo}
+\begin{frame}{Objeto de estudo - Interruptor monolítico bidirecional}
+  Considerando a integração entre motor e conversor utilizando um CSI:
+  \begin{itemize}
+    \item Qual seria o melhor semicondutor para os interruptores do CSI?
+    \item Quais figuras de mérito devem ser levadas em conta?
+    \item Existem \textit{part-numbers} disponíveis no mercado?
+    \item Quais limitações podemos encontrar?
+  \end{itemize}
+  
 \end{frame}
 
 \section{Fundamentos de dispositivos WBG e GaN}
@@ -286,6 +303,20 @@
   \end{itemize}
 \end{frame}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Problemas dos Si
+%   1. Já que os GaN tem menores capacitâncias
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}
+  \begin{justify}
+    \begin{itemize}
+      \item Em aplicações com \textit{hard-switching}, a capacitância de saída dos MOSFETs/IGBTs, além da recuperação reversa dos diodos intrínsecos, são os elementos parasitas que mais contribuem para as perdas de comutação.
+      \item Como surge o diodo parasita entre gate e source no GIT-GAN
+    \end{itemize}   
+  \end{justify}
+\end{frame}
+
 \section{Desafios, oportunidades e perspectivas}
 
 \begin{frame}{Desafios tecnológicos e de projeto}
@@ -345,7 +376,195 @@
   \end{itemize}
 \end{frame}
 
+
 \section{Teste}
+
+\begin{frame}{Aspectos gerais na concepção de MBDS}
+  \begin{itemize}
+    \item \textcolor{blue}{\textbf{Métodos de integração.}}
+    \begin{itemize}
+      \item Métodos que definem topologias para atinger dispositivos monolíticos bidirecionais em corrente.
+    \end{itemize}
+    \item \textcolor{blue}{\textbf{Processos de implementação.}}
+    \begin{itemize}
+      \item Tipo de semicondutores, como FET e IGBT e também parâmetros como isolantes, largura de canal \textit{etc}.
+    \end{itemize}
+    \item \textcolor{blue}{\textbf{Estruturas físicas}}
+    \begin{itemize}
+      \item \textit{Common-drain}, \textit{Common-source} \textit{etc}.
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%% Métodos de integração %%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Método 1: UDDC. Método inicial, devido ao pouco conhecimento de fabricação até então
+
+\begin{frame}{Métodos de integração}
+  \footnotesize
+  De acordo com \cite{gan}, temos basicamente três métodos construtivos para produzir chaves M-BDS:
+  \begin{itemize}
+    \footnotesize
+    \item Unidirectional discrete device combination (\textcolor{red}{\textbf{\textit{UDDC}}}).
+    \item Voltage controlled devices based monolithic integration (\textcolor{red}{\textbf{\textit{VCD-MI}}}).
+    \begin{itemize}
+      \footnotesize
+      \item \textcolor{red}{Criação de um chip que engloba diferentes dispositivos (FETs e IGBTs).}
+    \end{itemize}    
+    \item Current controlled devices based monolithic integration (\textcolor{red}{\textbf{\textit{CCD-MI}}}).    \begin{itemize}
+      \footnotesize
+      \item \textcolor{red}{Mesmo princípio que os VCDs-MI, porém p/ BJT.}
+    \end{itemize}    
+  \end{itemize}
+  
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Unidirectional discrete device combination
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%[
+
+\begin{frame}{Unidirectional discrete device combination - UDDC}
+    \begin{itemize}
+      \footnotesize
+      \item \textcolor{red}{Associação de dispositivos unidirecionais ex.: MOSFET e diodo em série.}
+      \item Fácil de produzir.
+      \item Tamanho do chip relativamente grande.
+      \item Perdas de condução elevadas devido a tensão de condução dos diodos.
+    \end{itemize}
+    \vspace{3mm}
+    \begin{figure}
+      \captionsetup{font=tiny}
+      \includegraphics[width=0.8\textwidth]{figs/chaves4x.pdf}
+      \\[4mm] 
+      \includegraphics[width=0.8\textwidth]{figs/chip4x.pdf}
+      \caption{Tipos de UDDC - Adaptado de \cite{kolar}}
+    \end{figure}
+ 
+
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Breve resumo sobre os dispositivos encontrados na industria, processo de fabricação, materiais etc.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}
+  \frametitle{Conclusão sobre os metodos de integração}
+  \vspace{2mm}
+  \footnotesize
+  Com isso, concluímos que GaN é o principal material utilizado; \textit{common-drain} é a principal estrutura utilizada; e VCD-MI é o principal método de integração utilizado.
+  \vspace{3mm}
+  \begin{figure}
+    \includegraphics[width=0.6\linewidth]{figs/materials.pdf}
+    \captionsetup{font=tiny}
+    \caption{\textit{Review} dos MBDS na literatura \cite{gan}.}
+  \end{figure}
+
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Process implementations
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}{Tipos de semicondutores em MBDS}
+
+\begin{itemize}
+  \item BJTs
+  \begin{itemize}
+    \item \textcolor{blue}{Vantagens: apresentam baixa distorção.}
+    \item \textcolor{red}{Desvantagens: apresentam baixa tensão de ruptura.}
+  \end{itemize}
+  \item FETs - Os mais comuns.
+  \begin{itemize}
+    \item \textcolor{blue}{Vantagens: apresentam processo de fabricação conhecido, suportam comutação rápida.}
+    \item \textcolor{red}{Desvantagens: apresentam deformações nas estruturas cristalinas que podem causar falso \textit{turn-on}(GaN-HEMT).}
+  \end{itemize}
+  \item IGBTs
+\end{itemize}
+  
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Métodos p/ GaN HEMT - GIT - Gate Injection transient
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}{GaN-based HEMT}
+
+\begin{justify}
+  GIT - \textit{Gate injection transient}: Injeção de átomos de fluorino na \textit{layer} AlGaN para causar uma depleção da 2DEG. Só que é difícil de controlar a quantidade de átomos que são inseridos na camada.
+\end{justify}
+
+\begin{justify}
+  \begin{itemize}
+    \item Problemas: Tensão de limiar $V_{g,th} \approx 2\;V$ - Muito baixa e sujeita ruídos. Nem sempre funciona usar $V_{gs} < 0$ pois no momento do \textit{turn-off} um grande pico de tensão negativa pode aparecer no terminal de gate, causando uma possível ruptura do componente.
+    \item Soluções:
+    \begin{itemize}
+      \item Em \cite{gatedrivergit}, um \textit{gate driver} RC utilizando \textit{two-step} turn-off é proposto. Apesar de ter bons resultados, limitando a tensão de gate para um limiar (negativo) fixo, dentro dos limites do componente, a complexidade do circuito pode vir a impedir o uso da solução.
+    \end{itemize}
+  \end{itemize}
+\end{justify}
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Métodos p/ cultiver p-GaN na layer AlGaN
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}{p-GaN na layer AlGaN}
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+    \justifying
+    \begin{itemize}
+      \item Processo consiste em destruir a 2DEG através do cultivo de cargas positivas (íons de magnérsio - $Mg^{2+}$) para criar uma estrutura "p-GaN" no topo da barreira AlGaN
+    \end{itemize}
+    \end{column}   
+  \begin{column}{0.5\textwidth}
+    \begin{figure}
+      \includegraphics[width=0.8\linewidth]{figs/pgan.pdf}
+      \captionsetup{font=tiny}
+      \caption{p-GaN M-BDS \cite{gan}}
+    \end{figure}
+  \end{column}
+  \end{columns}
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Métodos p/ "thin" a layer AlGaN
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}{Processo de "\textit{etching}" na \textit{layer} AlGaN}
+  O \textit{etching} é um processo, que consiste em "afinar" a camada \textit{AlGaN}, atuando na estrutura cristalina do material causando uma depleção controlada da 2DEG.
+  \begin{itemize}
+    \item Processos extremamente controlados, trazendo complexidade
+    \item Caso não haja sucesso no processo, degradação do componente pode ocorrer em forma de \textit{leakage gate current}, causando falsos turn-ons.
+  \end{itemize}
+\end{frame}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Métodos CS, CD, AP, DE
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{frame}{Topologia de circuitos para M-BDS}
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \begin{itemize}
+        \item \textit{Diode-embedded} - \textbf{DE}:
+        \item \textit{Antiparallel} - \textbf{AP}:
+        \item \textit{Common-drain} - \textbf{CD}:
+        \item \textit{Common-source} - \textbf{CS}:
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      \begin{figure}
+        \includegraphics[width=0.9\linewidth]{figs/structs.pdf}
+        \captionsetup{font=tiny}
+        \vspace{2mm}
+        \caption{Estrutura dos circuitos M-BDS - Adaptado de \cite{gan}.}
+      \end{figure}
+    \end{column}
+  \end{columns}
+
+\end{frame}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%   PROPRIEDADE DOS MATERIAIS %%%%%%%%%%
@@ -388,6 +607,11 @@
         \footnotesize
           \begin{justify}
            Fônons + Impurezas resultam em espalhamento que resultam em menor mobilidade.    
+           \begin{itemize}
+            \item Fônons
+            \item Impurezas
+            \item Temperatura
+           \end{itemize}
           \end{justify}
 
       \end{column}
@@ -401,7 +625,7 @@
       Onde:
       \begin{itemize}
         \item $v_d$ é chamada de \textit{drift velocity} ($\frac{cm}{s}$).
-        \item $E$ é o campo elétrico.
+        \item $E$ é o campo elétrico ($\frac{V}{cm-}$).
       \end{itemize}
 
 
@@ -410,10 +634,17 @@
   \end{columns}
 \end{frame}
 
+
+
 \section{Estrutura física do GaN}
 
 \begin{frame}{Estrutura física do GaN}
 
+Os dispositivos GaN são interruptores normalmente fechado, devido a presença da 2DEG. Porém através de alguns processos físicos, obtém-se os GaNs E-mode.
+
+Historicamente se usa dispositivos normal-aberto devido a simplificação de gate-driver e operação \textit{fail-safe}.
+
+\textcolor{red}{O que a polarização espontânea?}
 \begin{columns}[T]
 
     %==== Coluna da esquerda ====
@@ -498,6 +729,7 @@
 \nocite{*}
 
 \begin{frame}[allowframebreaks]{Referências}
+    
     \printbibliography
 \end{frame}
 

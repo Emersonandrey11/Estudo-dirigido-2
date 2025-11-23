@@ -64,6 +64,84 @@
       \endverb
       \keyw{Silicon carbide;Silicon;Substrates;Resistance;Voltage;Semiconductor diodes;Topology;Switches;Reviews;Performance evaluation;GaN;matrix converter;monolithic bidirectional switch;review;SiC}
     \endentry
+    \entry{kolar}{article}{}
+      \name{author}{2}{}{%
+        {{hash=b4fa3f3d7185a87ca922586c048260cd}{%
+           family={Huber},
+           familyi={H\bibinitperiod},
+           given={Jonas},
+           giveni={J\bibinitperiod}}}%
+        {{hash=78cc164754bb3d7c91e078b91c63481c}{%
+           family={Kolar},
+           familyi={K\bibinitperiod},
+           given={Johann\bibnamedelima W.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{8265c75535ad987fdafeca6c532c0be8}
+      \strng{fullhash}{8265c75535ad987fdafeca6c532c0be8}
+      \strng{bibnamehash}{8265c75535ad987fdafeca6c532c0be8}
+      \strng{authorbibnamehash}{8265c75535ad987fdafeca6c532c0be8}
+      \strng{authornamehash}{8265c75535ad987fdafeca6c532c0be8}
+      \strng{authorfullhash}{8265c75535ad987fdafeca6c532c0be8}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Power Electronics Magazine}
+      \field{number}{1}
+      \field{title}{Monolithic Bidirectional Power Transistors}
+      \field{volume}{10}
+      \field{year}{2023}
+      \field{pages}{28\bibrangedash 38}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1109/MPEL.2023.3234747
+      \endverb
+      \keyw{Renewable energy sources;Silicon carbide;Rectifiers;Voltage;Logic gates;Market research;Power electronics}
+    \endentry
+    \entry{gatedrivergit}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=341a005fd3e085e3491b401d1554c8cd}{%
+           family={Nosaka},
+           familyi={N\bibinitperiod},
+           given={Noriyuki},
+           giveni={N\bibinitperiod}}}%
+        {{hash=d222ed688744227b828a184fae5628b0}{%
+           family={Okada},
+           familyi={O\bibinitperiod},
+           given={Wataru},
+           giveni={W\bibinitperiod}}}%
+        {{hash=f17ee74ef1c4e96fabe865b23cade449}{%
+           family={Uematsu},
+           familyi={U\bibinitperiod},
+           given={Takeshi},
+           giveni={T\bibinitperiod}}}%
+        {{hash=e14832a785615baa4848ba217f554a92}{%
+           family={Zaitsu},
+           familyi={Z\bibinitperiod},
+           given={Toshiyuki},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{1f4204ad8e3e9cfd8b0d15e5e3820364}
+      \strng{fullhash}{631d9b323934ae88ff35b64d533e301a}
+      \strng{bibnamehash}{631d9b323934ae88ff35b64d533e301a}
+      \strng{authorbibnamehash}{631d9b323934ae88ff35b64d533e301a}
+      \strng{authornamehash}{1f4204ad8e3e9cfd8b0d15e5e3820364}
+      \strng{authorfullhash}{631d9b323934ae88ff35b64d533e301a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2020 IEEE Energy Conversion Congress and Exposition (ECCE)}
+      \field{title}{Novel GaN GIT Gate Driving Technique Using Two-Step Turn-Off Fashion}
+      \field{year}{2020}
+      \field{pages}{3131\bibrangedash 3138}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/ECCE44975.2020.9236236
+      \endverb
+      \keyw{Logic gates;Gallium nitride;Capacitance;Switches;MOSFET;Threshold voltage;Resistance;Gate Injection Transistor;gate drive;spike gate voltage;high frequency}
+    \endentry
   \enddatalist
 \endrefsection
 \endinput

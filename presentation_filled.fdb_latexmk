@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber presentation_filled"] 0 "presentation_filled.bcf" "presentation_filled.bbl" "presentation_filled" 1763513666.14684 -1
-  "presentation_filled.bcf" 1763513665.88977 107244 875ca23822c23123949cce1bf175ce84 "pdflatex"
-  "ref.bib" 1763273184.04724 564 8a6cd332d92fcbd71e4e670bfac61328 ""
+["biber presentation_filled"] 0 "presentation_filled.bcf" "presentation_filled.bbl" "presentation_filled" 1763858604.30904 -1
+  "presentation_filled.bcf" 1763858603.84346 107844 3e30d85cf46fbadb855b94802b2366ad "pdflatex"
+  "ref.bib" 1763793158.66877 1493 2141a43d931917c8e228042378c36bd2 ""
   (generated)
   "presentation_filled.bbl"
   "presentation_filled.blg"
   (rewritten before read)
-["pdflatex"] 1763513663.26771 "c:/Users/Emerson/desktop/codes/latex/ed2/presentation_filled.tex" "presentation_filled.pdf" "presentation_filled" 1763513666.14747 0
+["pdflatex"] 1763858599.67077 "c:/Users/Emerson/desktop/codes/latex/ed2/presentation_filled.tex" "presentation_filled.pdf" "presentation_filled" 1763858604.31069 0
   "C:/Users/Emerson/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1763420280.87123 81088 29d6fa367ac022d1b69251d68c0742e6 ""
   "C:/Users/Emerson/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1763273869.71706 24225991 541fdac217a30eb6b543a1b8d9c60fe2 ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
@@ -32,6 +32,7 @@
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmssbx10.tfm" 1136765053 1272 e2d13f0df30bf3ad990bb9d028e37f34 ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmssi10.tfm" 1136765053 1520 ca2bb4b78ac9800bd686e30c6d19ef95 ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmssi12.tfm" 1136765053 1532 48589e216c7fb787d0f3ee1a3047705d ""
+  "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmssi8.tfm" 1136765053 1500 7f49257eca65a87057f17452e9fe3ef5 ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmssi9.tfm" 1136765053 1524 db4bb1dddb7b51420776d94a5c70c2a5 ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmsy10.tfm" 1136765053 1124 6c73e740cf17375f03eec0ee63599741 ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmsy6.tfm" 1136765053 1116 933a60c408fc0a863a92debe84b2d294 ""
@@ -56,6 +57,7 @@
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi8.pfb" 1247596667 25168 33771b85f45c82138dd7745db7092d1c ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi9.pfb" 1247596666 25029 6f2cec9646ca278302ed7d604e506e3e ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1247596667 32569 5e5ddc8df908dea60932f3c484a54c0d ""
+  "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb" 1247596667 32587 1788b0c1c5b39540c96f5e42ccd6dae8 ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb" 1247596666 32442 c975af247b6702f7ca0c299af3616b80 ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb" 1247596667 31099 c85edf1dd5b9e826d67c9c7293b6786c ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/tex/context/base/mkii/supp-pdf.mkii" 1580390158 71627 94eb9990bed73c364d7f53f960cc8c5b ""
@@ -265,15 +267,20 @@
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1700127522 55487 80a65caedd3722f4c20a14a69e785d8f ""
   "C:/Users/Emerson/AppData/Local/Programs/MiKTeX/tex/latex/xkeyval/xkeyval.sty" 1656236919 4937 4ce600ce9bd4ec84d0250eb6892fcf4f ""
   "CSIxBench.jpg" 1763273170.87484 158284 a6a8e4ea315266a6d5ff590b42a342ad ""
-  "c:/Users/Emerson/desktop/codes/latex/ed2/presentation_filled.tex" 1763513662.68702 19915 8ea2f38beab1b0fded35adff370fd2f6 ""
+  "c:/Users/Emerson/desktop/codes/latex/ed2/presentation_filled.tex" 1763858599.04568 28374 81f21909e3a954803f1dc2590182d2fb ""
+  "figs/chaves4x.pdf" 1763761422.89378 22341 f631ce69860ce29ccfdeb50d13f11f96 ""
+  "figs/chip4x.pdf" 1763760976.54632 24563 ebc9b53754b310e61f20bdde51baae76 ""
   "figs/materiais.pdf" 1763416547.79751 179745 53646e4237a92a18d1cbc110ef41f9ce ""
+  "figs/materials.pdf" 1763658330.49727 203287 caa0b174add3be8f4bf4e27722028833 ""
+  "figs/pgan.pdf" 1763837518.1583 25891 6c15a704b7616f901ae6bc55ffd7f408 ""
+  "figs/structs.pdf" 1763849091.56428 148080 7d1ef5e31fc3d7baee9cf9838ece9bb1 ""
   "gan.pdf" 1763272195.14303 24403 0b7992950cef654b56e7a3c657889d8b ""
-  "presentation_filled.aux" 1763513665.83529 8247 38a41c12d25fe4c74b3885a2bc3c3370 "pdflatex"
-  "presentation_filled.bbl" 1763420296.40435 2566 4145f8f1806d12ca03e266a40fbc0fa2 "biber presentation_filled"
-  "presentation_filled.nav" 1763513665.89181 4765 a6c2496de6e7703738b3ed04b8ba05fc "pdflatex"
-  "presentation_filled.out" 1763513665.88577 2079 f5d33edd0321909401f98eb25083bb3d "pdflatex"
-  "presentation_filled.run.xml" 1763513665.89181 2500 4c021987b699498c533d6b279ae8e95e "pdflatex"
-  "presentation_filled.toc" 1763513665.89181 666 da9778ffdcbed94546b16d2bc0ad0d0f "pdflatex"
+  "presentation_filled.aux" 1763858603.81295 10165 aea5a9854a2ab46fa19312d7b1821acb "pdflatex"
+  "presentation_filled.bbl" 1763849149.18313 5980 fe4897316f4212606453773eedb7ab71 "biber presentation_filled"
+  "presentation_filled.nav" 1763858603.84646 5687 0b9d202e8ad804d63bc9ab55206e6dde "pdflatex"
+  "presentation_filled.out" 1763858603.83495 2079 f5d33edd0321909401f98eb25083bb3d "pdflatex"
+  "presentation_filled.run.xml" 1763858603.84546 2500 4c021987b699498c533d6b279ae8e95e "pdflatex"
+  "presentation_filled.toc" 1763858603.84646 666 f591850a0540d3615c0c89faaf4a9b4d "pdflatex"
   (generated)
   "presentation_filled.aux"
   "presentation_filled.bcf"

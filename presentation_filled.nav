@@ -13,78 +13,103 @@
 \headcommand {\beamer@framepages {5}{5}}
 \headcommand {\beamer@sectionpages {3}{5}}
 \headcommand {\beamer@subsectionpages {3}{5}}
-\headcommand {\sectionentry {2}{Fundamentos de dispositivos WBG e GaN}{6}{Fundamentos de dispositivos WBG e GaN}{0}}
-\headcommand {\beamer@subsectionpages {6}{5}}
-\headcommand {\beamer@subsectionentry {0}{2}{1}{6}{Materiais WBG e UWBG}}
-\headcommand {\slideentry {2}{1}{1}{6/6}{Materiais WBG e UWBG}{0}}
+\headcommand {\sectionentry {2}{Objeto de estudo}{6}{Objeto de estudo}{0}}
+\headcommand {\slideentry {2}{0}{1}{6/6}{}{0}}
 \headcommand {\beamer@framepages {6}{6}}
+\headcommand {\beamer@sectionpages {6}{6}}
 \headcommand {\beamer@subsectionpages {6}{6}}
-\headcommand {\beamer@subsectionentry {0}{2}{2}{7}{HEMT GaN lateral e R\_DS(on) dinâmico}}
-\headcommand {\slideentry {2}{2}{1}{7/7}{HEMT GaN lateral e R\_DS(on) dinâmico}{0}}
+\headcommand {\sectionentry {3}{Fundamentos de dispositivos WBG e GaN}{7}{Fundamentos de dispositivos WBG e GaN}{0}}
+\headcommand {\beamer@subsectionpages {7}{6}}
+\headcommand {\beamer@subsectionentry {0}{3}{1}{7}{Materiais WBG e UWBG}}
+\headcommand {\slideentry {3}{1}{1}{7/7}{Materiais WBG e UWBG}{0}}
 \headcommand {\beamer@framepages {7}{7}}
-\headcommand {\slideentry {2}{2}{2}{8/8}{HEMT GaN lateral e R\_DS(on) dinâmico}{0}}
+\headcommand {\beamer@subsectionpages {7}{7}}
+\headcommand {\beamer@subsectionentry {0}{3}{2}{8}{HEMT GaN lateral e R\_DS(on) dinâmico}}
+\headcommand {\slideentry {3}{2}{1}{8/8}{HEMT GaN lateral e R\_DS(on) dinâmico}{0}}
 \headcommand {\beamer@framepages {8}{8}}
-\headcommand {\slideentry {2}{2}{3}{9/9}{HEMT GaN lateral e R\_DS(on) dinâmico}{0}}
+\headcommand {\slideentry {3}{2}{2}{9/9}{HEMT GaN lateral e R\_DS(on) dinâmico}{0}}
 \headcommand {\beamer@framepages {9}{9}}
-\headcommand {\beamer@sectionpages {6}{9}}
-\headcommand {\beamer@subsectionpages {7}{9}}
-\headcommand {\sectionentry {3}{Chaves monolíticas bidirecionais (M-BDS)}{10}{Chaves monolíticas bidirecionais (M-BDS)}{0}}
-\headcommand {\slideentry {3}{0}{1}{10/10}{}{0}}
+\headcommand {\slideentry {3}{2}{3}{10/10}{HEMT GaN lateral e R\_DS(on) dinâmico}{0}}
 \headcommand {\beamer@framepages {10}{10}}
-\headcommand {\slideentry {3}{0}{2}{11/11}{}{0}}
+\headcommand {\beamer@sectionpages {7}{10}}
+\headcommand {\beamer@subsectionpages {8}{10}}
+\headcommand {\sectionentry {4}{Chaves monolíticas bidirecionais (M-BDS)}{11}{Chaves monolíticas bidirecionais (M-BDS)}{0}}
+\headcommand {\slideentry {4}{0}{1}{11/11}{}{0}}
 \headcommand {\beamer@framepages {11}{11}}
-\headcommand {\slideentry {3}{0}{3}{12/12}{}{0}}
+\headcommand {\slideentry {4}{0}{2}{12/12}{}{0}}
 \headcommand {\beamer@framepages {12}{12}}
-\headcommand {\beamer@sectionpages {10}{12}}
-\headcommand {\beamer@subsectionpages {10}{12}}
-\headcommand {\sectionentry {4}{Aplicação ao conversor fonte de corrente (CSI)}{13}{Aplicação ao conversor fonte de corrente (CSI)}{0}}
-\headcommand {\slideentry {4}{0}{1}{13/13}{}{0}}
+\headcommand {\slideentry {4}{0}{3}{13/13}{}{0}}
 \headcommand {\beamer@framepages {13}{13}}
-\headcommand {\slideentry {4}{0}{2}{14/14}{}{0}}
+\headcommand {\beamer@sectionpages {11}{13}}
+\headcommand {\beamer@subsectionpages {11}{13}}
+\headcommand {\sectionentry {5}{Aplicação ao conversor fonte de corrente (CSI)}{14}{Aplicação ao conversor fonte de corrente (CSI)}{0}}
+\headcommand {\slideentry {5}{0}{1}{14/14}{}{0}}
 \headcommand {\beamer@framepages {14}{14}}
-\headcommand {\slideentry {4}{0}{3}{15/15}{}{0}}
+\headcommand {\slideentry {5}{0}{2}{15/15}{}{0}}
 \headcommand {\beamer@framepages {15}{15}}
-\headcommand {\slideentry {4}{0}{4}{16/16}{}{0}}
+\headcommand {\slideentry {5}{0}{3}{16/16}{}{0}}
 \headcommand {\beamer@framepages {16}{16}}
-\headcommand {\beamer@sectionpages {13}{16}}
-\headcommand {\beamer@subsectionpages {13}{16}}
-\headcommand {\sectionentry {5}{Desafios, oportunidades e perspectivas}{17}{Desafios, oportunidades e perspectivas}{0}}
-\headcommand {\slideentry {5}{0}{1}{17/17}{}{0}}
+\headcommand {\slideentry {5}{0}{4}{17/17}{}{0}}
 \headcommand {\beamer@framepages {17}{17}}
-\headcommand {\slideentry {5}{0}{2}{18/18}{}{0}}
+\headcommand {\slideentry {5}{0}{5}{18/18}{}{0}}
 \headcommand {\beamer@framepages {18}{18}}
-\headcommand {\slideentry {5}{0}{3}{19/19}{}{0}}
+\headcommand {\beamer@sectionpages {14}{18}}
+\headcommand {\beamer@subsectionpages {14}{18}}
+\headcommand {\sectionentry {6}{Desafios, oportunidades e perspectivas}{19}{Desafios, oportunidades e perspectivas}{0}}
+\headcommand {\slideentry {6}{0}{1}{19/19}{}{0}}
 \headcommand {\beamer@framepages {19}{19}}
-\headcommand {\beamer@sectionpages {17}{19}}
-\headcommand {\beamer@subsectionpages {17}{19}}
-\headcommand {\sectionentry {6}{Teste}{20}{Teste}{0}}
-\headcommand {\slideentry {6}{0}{1}{20/20}{}{0}}
+\headcommand {\slideentry {6}{0}{2}{20/20}{}{0}}
 \headcommand {\beamer@framepages {20}{20}}
-\headcommand {\slideentry {6}{0}{2}{21/21}{}{0}}
+\headcommand {\slideentry {6}{0}{3}{21/21}{}{0}}
 \headcommand {\beamer@framepages {21}{21}}
-\headcommand {\beamer@sectionpages {20}{21}}
-\headcommand {\beamer@subsectionpages {20}{21}}
-\headcommand {\sectionentry {7}{Estrutura física do GaN}{22}{Estrutura física do GaN}{0}}
+\headcommand {\beamer@sectionpages {19}{21}}
+\headcommand {\beamer@subsectionpages {19}{21}}
+\headcommand {\sectionentry {7}{Teste}{22}{Teste}{0}}
 \headcommand {\slideentry {7}{0}{1}{22/22}{}{0}}
 \headcommand {\beamer@framepages {22}{22}}
-\headcommand {\beamer@sectionpages {22}{22}}
-\headcommand {\beamer@subsectionpages {22}{22}}
-\headcommand {\sectionentry {8}{Conclusões}{23}{Conclusões}{0}}
-\headcommand {\slideentry {8}{0}{1}{23/23}{}{0}}
+\headcommand {\slideentry {7}{0}{2}{23/23}{}{0}}
 \headcommand {\beamer@framepages {23}{23}}
-\headcommand {\slideentry {8}{0}{2}{24/24}{}{0}}
+\headcommand {\slideentry {7}{0}{3}{24/24}{}{0}}
 \headcommand {\beamer@framepages {24}{24}}
-\headcommand {\slideentry {8}{0}{3}{25/25}{}{0}}
+\headcommand {\slideentry {7}{0}{4}{25/25}{}{0}}
 \headcommand {\beamer@framepages {25}{25}}
-\headcommand {\beamer@sectionpages {23}{25}}
-\headcommand {\beamer@subsectionpages {23}{25}}
-\headcommand {\sectionentry {9}{References}{26}{References}{0}}
-\headcommand {\slideentry {9}{0}{0}{26/26}{}{0}}
+\headcommand {\slideentry {7}{0}{5}{26/26}{}{0}}
 \headcommand {\beamer@framepages {26}{26}}
-\headcommand {\slideentry {9}{0}{1}{27/27}{}{0}}
+\headcommand {\slideentry {7}{0}{6}{27/27}{}{0}}
 \headcommand {\beamer@framepages {27}{27}}
-\headcommand {\beamer@partpages {1}{27}}
-\headcommand {\beamer@subsectionpages {23}{27}}
-\headcommand {\beamer@sectionpages {23}{27}}
-\headcommand {\beamer@documentpages {27}}
-\headcommand {\gdef \inserttotalframenumber {27}}
+\headcommand {\slideentry {7}{0}{7}{28/28}{}{0}}
+\headcommand {\beamer@framepages {28}{28}}
+\headcommand {\slideentry {7}{0}{8}{29/29}{}{0}}
+\headcommand {\beamer@framepages {29}{29}}
+\headcommand {\slideentry {7}{0}{9}{30/30}{}{0}}
+\headcommand {\beamer@framepages {30}{30}}
+\headcommand {\slideentry {7}{0}{10}{31/31}{}{0}}
+\headcommand {\beamer@framepages {31}{31}}
+\headcommand {\slideentry {7}{0}{11}{32/32}{}{0}}
+\headcommand {\beamer@framepages {32}{32}}
+\headcommand {\beamer@sectionpages {22}{32}}
+\headcommand {\beamer@subsectionpages {22}{32}}
+\headcommand {\sectionentry {8}{Estrutura física do GaN}{33}{Estrutura física do GaN}{0}}
+\headcommand {\slideentry {8}{0}{1}{33/33}{}{0}}
+\headcommand {\beamer@framepages {33}{33}}
+\headcommand {\beamer@sectionpages {33}{33}}
+\headcommand {\beamer@subsectionpages {33}{33}}
+\headcommand {\sectionentry {9}{Conclusões}{34}{Conclusões}{0}}
+\headcommand {\slideentry {9}{0}{1}{34/34}{}{0}}
+\headcommand {\beamer@framepages {34}{34}}
+\headcommand {\slideentry {9}{0}{2}{35/35}{}{0}}
+\headcommand {\beamer@framepages {35}{35}}
+\headcommand {\slideentry {9}{0}{3}{36/36}{}{0}}
+\headcommand {\beamer@framepages {36}{36}}
+\headcommand {\beamer@sectionpages {34}{36}}
+\headcommand {\beamer@subsectionpages {34}{36}}
+\headcommand {\sectionentry {10}{References}{37}{References}{0}}
+\headcommand {\slideentry {10}{0}{0}{37/37}{}{0}}
+\headcommand {\beamer@framepages {37}{37}}
+\headcommand {\slideentry {10}{0}{1}{38/38}{}{0}}
+\headcommand {\beamer@framepages {38}{38}}
+\headcommand {\beamer@partpages {1}{38}}
+\headcommand {\beamer@subsectionpages {34}{38}}
+\headcommand {\beamer@sectionpages {34}{38}}
+\headcommand {\beamer@documentpages {38}}
+\headcommand {\gdef \inserttotalframenumber {38}}

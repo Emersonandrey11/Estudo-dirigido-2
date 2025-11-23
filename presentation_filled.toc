@@ -1,10 +1,11 @@
 \beamer@sectionintoc {1}{Introdução e Motivação}{3}{0}{1}
-\beamer@sectionintoc {2}{Fundamentos de dispositivos WBG e GaN}{6}{0}{2}
-\beamer@subsectionintoc {2}{1}{Materiais WBG e UWBG}{6}{0}{2}
-\beamer@subsectionintoc {2}{2}{HEMT GaN lateral e R\_DS(on) dinâmico}{7}{0}{2}
-\beamer@sectionintoc {3}{Chaves monolíticas bidirecionais (M-BDS)}{10}{0}{3}
-\beamer@sectionintoc {4}{Aplicação ao conversor fonte de corrente (CSI)}{13}{0}{4}
-\beamer@sectionintoc {5}{Desafios, oportunidades e perspectivas}{17}{0}{5}
-\beamer@sectionintoc {6}{Teste}{20}{0}{6}
-\beamer@sectionintoc {7}{Estrutura física do GaN}{22}{0}{7}
-\beamer@sectionintoc {8}{Conclusões}{23}{0}{8}
+\beamer@sectionintoc {2}{Objeto de estudo}{6}{0}{2}
+\beamer@sectionintoc {3}{Fundamentos de dispositivos WBG e GaN}{7}{0}{3}
+\beamer@subsectionintoc {3}{1}{Materiais WBG e UWBG}{7}{0}{3}
+\beamer@subsectionintoc {3}{2}{HEMT GaN lateral e R\_DS(on) dinâmico}{8}{0}{3}
+\beamer@sectionintoc {4}{Chaves monolíticas bidirecionais (M-BDS)}{11}{0}{4}
+\beamer@sectionintoc {5}{Aplicação ao conversor fonte de corrente (CSI)}{14}{0}{5}
+\beamer@sectionintoc {6}{Desafios, oportunidades e perspectivas}{19}{0}{6}
+\beamer@sectionintoc {7}{Teste}{22}{0}{7}
+\beamer@sectionintoc {8}{Estrutura física do GaN}{33}{0}{8}
+\beamer@sectionintoc {9}{Conclusões}{34}{0}{9}
